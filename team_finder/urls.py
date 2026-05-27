@@ -5,10 +5,10 @@ from django.shortcuts import redirect
 from django.urls import path, include
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
-    path('', lambda request: redirect('/projects/list/')),
-    path('users/', include(('users.urls', 'users'), namespace='users')),
-    path('projects/', include(('projects.urls', 'projects'), namespace='projects')),
+    path("admin/", admin.site.urls),
+    path("", lambda request: redirect("/projects/list/")),
+    path("users/", include(("users.urls", "users"), namespace="users")),
+    path("projects/", include(("projects.urls", "projects"), namespace="projects")),
 ]
 
 if settings.DEBUG:
